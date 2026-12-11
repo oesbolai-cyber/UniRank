@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+}
+
+[data-font-style="classic"] {
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+}
+
+[data-font-style="modern"] {
+  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: #FFFBF5;
+    color: #231A16;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-display);
+}
+
+/* Custom smooth warm scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(180, 125, 86, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(180, 100, 50, 0.65);
+}

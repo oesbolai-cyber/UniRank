@@ -1,0 +1,8 @@
+{
+  "name": "last UniRank Guide",
+  "description": "Explore top-ranked universities and their specific admission requirements in one convenient platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
